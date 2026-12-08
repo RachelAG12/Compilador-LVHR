@@ -1,0 +1,24 @@
+// LVH+R - Exemplo: Fatorial
+// Mostra: comentarios, int/string, leia, escreva, SE/SENAO, repete, operadores logicos
+
+int n
+int i
+int fat
+string nome
+
+imprima("Qual o seu nome? ")
+leia(nome)
+imprima("Digite um inteiro entre 0 e 18: ")
+leia(n)
+
+SE (n < 0 ou n > 18) {
+    escreva("Ola, ", nome, "! Numero fora do intervalo.")
+} SENAO {
+    fat = 1
+    i = 2
+    repete (i <= n) {
+        fat = fat * i
+        i = i + 1
+    }
+    escreva("Ola, ", nome, "! ", n, "! = ", fat)
+}

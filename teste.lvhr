@@ -1,0 +1,50 @@
+// Teste geral da linguagem LVH+R
+/* Verifica tipos, vetor, repeticao,
+   condicionais, ternario e operadores */
+
+string nome
+int n
+float pesos[2]
+float soma_pesos
+int i
+
+imprima("Digite seu nome: ")
+leia(nome)
+
+imprima("Digite um inteiro positivo: ")
+leia(n)
+
+pesos[0] = 2.0
+pesos[1] = 3.0
+soma_pesos = 0.0
+i = 0
+
+SE (n <= 0) {
+    escreva("Numero invalido, usando 3 como padrao.")
+    n = 3
+} SENAO {
+    escreva("Valor aceito: ", n)
+}
+
+int contador
+int acumulado
+contador = 1
+acumulado = 0
+
+repete (contador <= n) {
+    acumulado = acumulado + contador
+    contador = contador + 1
+}
+
+repete (i < 2) {
+    soma_pesos = soma_pesos + pesos[i]
+    i = i + 1
+}
+
+string status
+status = (acumulado > 5 e soma_pesos == 5.0) ? "APROVADO_TESTE" : "BASICO"
+
+escreva("Ola, ", nome, "!")
+escreva("Soma de 1 ate ", n, ": ", acumulado)
+escreva("Soma dos pesos: ", soma_pesos)
+escreva("Status: ", status)
